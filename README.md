@@ -4,6 +4,9 @@
 # Uwuify
 A Vencord plugin that automatically "uwuify's" Messages Before they're sent
 
+What is vencord?
+Vencord is a discord client modification
+
 Dont know how install a custom vencord plugin?
 
 https://docs.vencord.dev/installing/
